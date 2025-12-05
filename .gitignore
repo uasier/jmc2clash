@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+.envrc
+.python-version
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.cache/
+
+# Tooling
+.uv/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.log
+nosetests.xml
+pytestdebug.log
+
+# Editors and OS files
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local data
+instance/
+*.db
+*.sqlite3
