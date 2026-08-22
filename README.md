@@ -22,7 +22,14 @@ source .venv/bin/activate
 Start the service locally:
 
 ```bash
-FLASK_APP=app.py uv run flask run --host=0.0.0.0 --port=5000
+FLASK_APP=app.py uv run flask run --host=0.0.0.0 --port=40100
+```
+
+Docker Compose 将容器内 `10002` 映射到主机 `40100`：
+
+```bash
+docker compose up -d --build
+# 访问 http://localhost:40100/convert?...
 ```
 
 Then invoke the `/convert` endpoint with your JMS subscription URL as a query parameter:
@@ -31,7 +38,7 @@ Then invoke the `/convert` endpoint with your JMS subscription URL as a query pa
 If you cannot easily URL-encode, temporarily replace `&` with `|` before sending (the service converts `|` back to `&`).
 
 ```bash
-https://localhost:5000/convert?url=https://jmssub.net/members/getsub.php?service=xxxxxx|id=xxxxxxxxxx
+http://localhost:40100/convert?url=https://jmssub.net/members/getsub.php?service=xxxxxx|id=xxxxxxxxxx
 ```
 
 The endpoint responds with Clash YAML (including both Shadowsocks and VMess proxies) that can be imported directly or hosted as a Clash subscription URL.

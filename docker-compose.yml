@@ -1,0 +1,7 @@
+services:
+  jmc2clash:
+    build: .
+    container_name: jmc2clash
+    ports:
+      - "40100:10002"
+    restart: unless-stopped
